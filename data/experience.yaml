@@ -7,11 +7,15 @@
   end: ""
   location: Porto Alegre, RS
   role:
-    pt: Analista de Risco Social, Ambiental e Climático
-    en: Social, Environmental and Climate Risk Analyst
+    pt: Analista de Dados Jr · Risco Social, Ambiental e Climático
+    en: Junior Data Analyst · Social, Environmental and Climate Risk
   type:
-    pt: Estágio
-    en: Internship
+    pt: Efetivo
+    en: Full-time
+  # Linha discreta abaixo do período (opcional em qualquer experiência)
+  note:
+    pt: Efetivado após o período de estágio na mesma área.
+    en: Hired full-time after interning in the same team.
   bullets:
     pt:
       - Treinamento e refinamento de modelos de machine learning e de modelos analíticos de previsão.

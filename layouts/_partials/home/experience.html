@@ -79,6 +79,9 @@
               <span class="job__when"><time datetime="{{ .start }}">{{ partial "month.html" .start }}</time> – {{ with .end }}<time datetime="{{ . }}">{{ partial "month.html" . }}</time>{{ else }}{{ T "present" }}{{ end }}</span>
               <span class="job__where">{{ partial "icon.html" "pin" }}{{ .location }}</span>
             </p>
+            {{- with .note }}
+            <p class="job__note">{{ partial "icon.html" "arrow-up" }}{{ partial "tr.html" . }}</p>
+            {{- end }}
           </header>
           <ul class="job__bullets">
             {{- range partial "tr.html" .bullets }}

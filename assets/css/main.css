@@ -656,6 +656,11 @@ main:focus { outline: none; }
 .job__when { font: 500 .8rem/1.5 var(--font-mono); color: var(--text-2); }
 .job__where { display: inline-flex; align-items: center; gap: .3rem; }
 .job__where .icon { width: 14px; height: 14px; }
+.job__note {
+  display: inline-flex; align-items: flex-start; gap: .35rem; margin: 0;
+  font-size: .84rem; line-height: 1.45; color: var(--accent);
+}
+.job__note .icon { flex: none; width: 14px; height: 14px; margin-top: .15rem; }
 .job__bullets { margin: 0; padding-left: 1.1rem; color: var(--text-2); }
 .job__bullets li { margin: 0 0 .35rem; padding-left: .2rem; }
 .job__bullets li::marker { color: var(--c1); }
